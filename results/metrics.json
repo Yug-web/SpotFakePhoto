@@ -1,0 +1,51 @@
+{
+  "accuracy": 0.95,
+  "f1": 0.949495,
+  "precision": 0.959184,
+  "recall": 0.94,
+  "roc_auc": 0.978,
+  "confusion_matrix": [
+    [
+      48,
+      2
+    ],
+    [
+      3,
+      47
+    ]
+  ],
+  "n_features": 11,
+  "feature_names": [
+    "spectral_entropy",
+    "peak_sharpness",
+    "color_temp_ratio",
+    "hue_entropy",
+    "val_mean",
+    "highlight_ratio",
+    "laplacian_spatial_std",
+    "noise_level",
+    "glcm_contrast",
+    "lum_uniformity",
+    "grad_std"
+  ],
+  "n_samples": 100,
+  "cv_folds": 5,
+  "latency": {
+    "classifier_only_ms": 0.976,
+    "end_to_end_ms": 268.1,
+    "device": "laptop CPU"
+  },
+  "cost": {
+    "on_device": {
+      "latency_ms_estimate": 1340.5,
+      "cost_per_1k_usd": 0.0,
+      "note": "Runs free on user's device; no server required."
+    },
+    "cloud_lambda_512mb": {
+      "latency_ms_warm": 804.3,
+      "cost_per_1k_usd": 0.0067,
+      "cost_per_1m_usd": 6.7,
+      "note": "AWS Lambda warm container. Pricing: $0.0000166667/GB-s."
+    }
+  }
+}
